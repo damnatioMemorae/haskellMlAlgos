@@ -1,0 +1,56 @@
+steps:
+  # - unicode_syntax:
+  #     add_language_pragma: true
+  # - module_header:
+  #     indent: 8
+  #     sort: true
+  #     break_where: single
+  #     open_bracket: same_line
+
+  - records:
+      equals: "same_line"
+      first_field: "same_line"
+      field_comment: 8
+      deriving: 8
+      via: "same_line"
+      sort_deriving: true
+      break_enums: false
+      break_single_constructors: true
+      curried_context: true
+
+  - simple_align:
+      cases: always
+      top_level_patterns: always
+      records: always
+      multi_way_if: always
+
+  - imports:
+      align: global
+      list_align: after_alias
+      pad_module_names: true
+      long_list_align: new_line_multiline
+      empty_list_align: right_after
+      list_padding: module_name
+      separate_lists: true
+      space_surround: false
+      post_qualify: true
+      group_imports: true
+      group_rules:
+        - match: ".*"
+          sub_group: "^[^.]+"
+
+  - language_pragmas:
+      style: vertical
+      align: true
+      remove_redundant: true
+      language_prefix: LANGUAGE
+
+  - tabs:
+      spaces: 8
+
+  - trailing_whitespace: {}
+  - squash: {}
+
+columns: 80
+newline: native
+cabal: true

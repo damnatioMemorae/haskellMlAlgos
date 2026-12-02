@@ -1,0 +1,92 @@
+cabal-version:      3.0
+name:               hsMlAlgos
+version:            0.1.0.0
+synopsis:           Implementation of common Machine Learning algorithms in pure Haskell
+category:           Machine Learning
+license:            MIT
+license-file:       LICENSE
+author:             damnatioMemorae
+maintainer:         damnatioMemorae
+build-type:         Simple
+
+common warnings
+        ghc-options: -Wall
+
+library
+        import:          warnings
+        hs-source-dirs:  src
+        exposed-modules: ML.App
+                       , ML.Archive
+                       , ML.Config
+                       , ML.Csv
+                       , ML.Dataset
+                       , ML.Kaggle
+                       , ML.Metrics
+                       , ML.Models.KMeans
+                       , ML.Models.Neural
+                       , ML.Models.Tree
+                       , ML.Preprocess
+                       , ML.Serialize
+                       , ML.Training
+                       , ML.Types
+        build-depends: base                 >= 4.18    && < 5
+                     , aeson                >= 2.0     && < 2.3
+                     , base64-bytestring    >= 1.2     && < 1.3
+                     , bytestring           >= 0.11    && < 0.13
+                     , cassava              >= 0.5     && < 0.6
+                     , containers           >= 0.6     && < 0.9
+                     , directory            >= 1.3     && < 1.4
+                     , filepath             >= 1.4     && < 1.6
+                     , http-client          >= 0.7     && < 0.8
+                     , http-client-tls      >= 0.3     && < 0.4
+                     , http-types           >= 0.12    && < 0.13
+                     , mtl                  >= 2.2     && < 2.4
+                     , optparse-applicative >= 0.17    && < 0.19
+                     , random               >= 1.2     && < 1.4
+                     , random-shuffle       >= 0.0.4   && < 0.1
+                     , Synapse              >= 0.1.0.2 && < 0.2
+                     , text                 >= 2.0     && < 2.2
+                     , transformers         >= 0.6     && < 0.7
+                     , unordered-containers >= 0.2     && < 0.3
+                     , vector               >= 0.13    && < 0.14
+                     , zip-archive          >= 0.4     && < 0.5
+        default-language:   Haskell2010
+        default-extensions: DeriveAnyClass
+                            DeriveGeneric
+                            DerivingStrategies
+                            FlexibleContexts
+                            LambdaCase
+                            OverloadedStrings
+
+executable ML
+        import:         warnings
+        hs-source-dirs: app
+        main-is:        Main.hs
+        build-depends: base                 >= 4.18 && < 5
+                     , optparse-applicative >= 0.17 && < 0.19
+                     , transformers         >= 0.6  && < 0.7
+                     , hsMlAlgos
+                     , text
+        default-language:   Haskell2010
+        default-extensions: LambdaCase
+                            OverloadedStrings
+        ghc-options: -threaded -rtsopts
+
+test-suite ml-test
+        import:           warnings
+        type:             exitcode-stdio-1.0
+        hs-source-dirs:   test
+        main-is:          Spec.hs
+        build-depends: base        >= 4.18 && < 5
+                     , random      >= 1.2  && < 1.4
+                     , tasty       >= 1.4  && < 1.6
+                     , tasty-hunit >= 0.10 && < 0.11
+                     , hsMlAlgos
+                     , containers
+                     , directory
+                     , filepath
+                     , text
+                     , vector
+        default-language:   Haskell2010
+        default-extensions: LambdaCase
+                            OverloadedStrings

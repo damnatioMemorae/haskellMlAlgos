@@ -1,0 +1,8 @@
+data
+dist-newstyle/
+
+.env
+.env.*
+!.env.example
+
+model/*
