@@ -1,10 +1,10 @@
 module ML.Models.Tree ( Tree   (..)
-                             , Forest (..)
-                             , buildTree
-                             , buildForest
-                             , predictTree
-                             , predictForest
-                             ) where
+                      , Forest (..)
+                      , buildTree
+                      , buildForest
+                      , predictTree
+                      , predictForest
+                      ) where
 
 import qualified Data.Map.Strict         as M
 import           Control.Monad              (replicateM)

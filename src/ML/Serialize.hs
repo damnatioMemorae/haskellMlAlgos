@@ -1,4 +1,7 @@
-module ML.Serialize ( ModelArtifact (..) , saveArtifact , payload) where
+module ML.Serialize ( ModelArtifact (..)
+                    , saveArtifact
+                    , payload
+                    ) where
 
 import qualified Data.Aeson.Key          as Key
 import qualified Data.ByteString.Lazy    as BL

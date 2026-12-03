@@ -1,11 +1,11 @@
 module ML.Dataset ( detectTargetColumn
-                         , detectFeatureColumns
-                         , looksNumeric
-                         , splitDataset
-                         , targetValues
-                         , rawFeatureMatrix
-                         , columnNames
-                         ) where
+                  , detectFeatureColumns
+                  , looksNumeric
+                  , splitDataset
+                  , targetValues
+                  , rawFeatureMatrix
+                  , columnNames
+                  ) where
 
 import qualified Data.Map.Strict    as M
 import qualified Data.Text          as T

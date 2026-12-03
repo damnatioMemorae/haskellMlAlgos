@@ -2,10 +2,10 @@
 
 module ML.Types ( AppError  (..)
                 , Algorithm (..)
+                , Dataset   (..)
                 , allAlgorithms
                 , algorithmName
                 , parseAlgorithm
-                , Dataset   (..)
                 , rowCount
                 , tryIO
                 , throwApp
@@ -54,8 +54,9 @@ parseAlgorithm raw = case T.toLower (T.pack raw) of
         "logreg"  -> Right LogReg
         "dectree" -> Right DecTree
         "randfor" -> Right RandFor
-        other     -> Left $ "unknown algorithm '" <> T.unpack other
-                        <> "'; use kmeans, linreg, logreg, dectree, randfor"
+        other     -> Left $  "unknown algorithm '"
+                          <> T.unpack other
+                          <> "'; use kmeans, linreg, logreg, dectree, randfor"
 
 data Dataset = Dataset { datasetColumns :: [Text]
                        , datasetRows    :: Vector (Map Text Text)

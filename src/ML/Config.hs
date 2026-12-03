@@ -1,4 +1,6 @@
-module ML.Config ( Options (..) , optionsParser) where
+module ML.Config ( Options (..)
+                 , optionsParser
+                 ) where
 
 import qualified Data.Text        as T
 import           ML.Types            (algorithmName, parseAlgorithm)

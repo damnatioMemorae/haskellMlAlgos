@@ -1,4 +1,6 @@
-module ML.Archive ( extractArchive , findCsv) where
+module ML.Archive ( extractArchive
+                  , findCsv
+                  ) where
 
 import qualified Codec.Archive.Zip       as Zip
 import qualified Data.ByteString.Lazy    as BL

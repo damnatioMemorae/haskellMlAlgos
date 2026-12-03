@@ -1,4 +1,9 @@
-module ML.Metrics ( accuracy , mse , rmse , r2 , clusterCounts) where
+module ML.Metrics ( accuracy
+                  , mse
+                  , rmse
+                  , r2
+                  , clusterCounts
+                  ) where
 
 import qualified Data.Map.Strict as M
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------

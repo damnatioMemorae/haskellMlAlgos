@@ -1,8 +1,8 @@
 module ML.Models.KMeans ( KMeansModel (..)
-                               , fitKMeans
-                               , predictKMeans
-                               , inertia
-                               ) where
+                        , fitKMeans
+                        , predictKMeans
+                        , inertia
+                        ) where
 
 import qualified Synapse.Tensors.Vec   as V
 import           Data.Aeson            (FromJSON, ToJSON)

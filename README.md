@@ -1,4 +1,4 @@
-## Models
+# Models
 
 | Model | Implementation |
 | --- | --- |
@@ -11,7 +11,7 @@
 All neural and tensor mathematics uses
 [`Synapse`](https://hackage.haskell.org/package/Synapse) `0.1.0.2`.
 
-## Requirements
+# Requirements
 
 - GHC 9.10.3 (the project pins it through `cabal.project`)
 - `cabal-install` 3.10 or newer
@@ -22,14 +22,14 @@ If you use `ghcup`, install the compiler with:
 ghcup install ghc 9.10.3
 ```
 
-## Build and test
+# Build and test
 
 ```bash
 cabal build
 cabal test
 ```
 
-## Run
+# Run
 
 Download the dataset with Kaggle credentials in `.env` (or in the environment):
 
@@ -38,13 +38,13 @@ cp .env.example .env
 cabal run ml -- all
 ```
 
-### Offline / existing CSV
+## Offline / existing CSV
 
 ```bash
 cabal run ml -- all --csv data/dataset/data.csv
 ```
 
-### Select a model
+## Select a model
 
 ```bash
 cabal run ml -- kmeans  --csv data/dataset/data.csv
@@ -60,7 +60,7 @@ The optional second positional argument overrides the auto-detected target:
 cabal run ml -- all mistriage --csv data/dataset/data.csv
 ```
 
-### Options
+## Options
 
 ```text
 --csv PATH            use an existing CSV instead of downloading

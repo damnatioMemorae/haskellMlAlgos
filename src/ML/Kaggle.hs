@@ -1,4 +1,7 @@
-module ML.Kaggle ( downloadDataset , loadEnv , lookupSetting) where
+module ML.Kaggle ( downloadDataset
+                 , loadEnv
+                 , lookupSetting
+                 ) where
 
 import qualified Data.ByteString.Base64  as Base64
 import qualified Data.ByteString.Lazy    as BL

@@ -1,4 +1,6 @@
-module ML.Csv ( loadCsv , parseDouble) where
+module ML.Csv ( loadCsv
+              , parseDouble
+              ) where
 
 import qualified Data.Text               as T
 import qualified Data.ByteString         as BS

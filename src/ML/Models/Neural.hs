@@ -1,12 +1,12 @@
 module ML.Models.Neural ( NeuralConfig     (..)
-                               , NeuralClassifier (..)
-                               , trainRegression
-                               , predictRegression
-                               , trainClassifier
-                               , predictProbabilities
-                               , classify
-                               , softmaxValue
-                               ) where
+                        , NeuralClassifier (..)
+                        , trainRegression
+                        , predictRegression
+                        , trainClassifier
+                        , predictProbabilities
+                        , classify
+                        , softmaxValue
+                        ) where
 
 import qualified Synapse.Tensors.Mat as M
 import qualified Synapse.Tensors.Vec as V

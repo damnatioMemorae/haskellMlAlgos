@@ -1,8 +1,8 @@
 module ML.Training ( PreparedData (..)
-                          , ModelReport  (..)
-                          , prepareData
-                          , runTraining
-                          ) where
+                   , ModelReport  (..)
+                   , prepareData
+                   , runTraining
+                   ) where
 
 import qualified Data.Text               as T
 import qualified Data.Map.Strict         as M
